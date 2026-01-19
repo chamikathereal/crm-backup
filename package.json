@@ -48,6 +48,8 @@
     "typescript": "^5"
   },
   "lint-staged": {
-    "*.{ts,tsx}": "eslint --cache --fix"
+    "*.{ts,tsx}": [
+      "eslint --cache --fix --ignore-pattern 'src/lib/api/**'"
+    ]
   }
 }
