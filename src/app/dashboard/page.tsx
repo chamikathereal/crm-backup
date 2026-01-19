@@ -1,6 +1,7 @@
 "use client";
 
 import { AppSidebar } from "@/components/app-sidebar";
+import { ProtectedRoute } from "@/components/protected-route";
 import {
   Breadcrumb,
   BreadcrumbItem,
@@ -31,6 +32,7 @@ import {
   Calendar,
   Clock,
 } from "lucide-react";
+import { useAuth } from "@/components/providers/auth-provider";
 
 // Mock data - will be replaced with API data
 const recentLeads = [
@@ -119,203 +121,211 @@ const activityTypeColors: Record<string, string> = {
 };
 
 export default function DashboardPage() {
+  const { user } = useAuth();
+
   return (
-    <SidebarProvider>
-      <AppSidebar />
-      <SidebarInset>
-        <header className="flex h-16 shrink-0 items-center gap-2 border-b">
-          <div className="flex items-center gap-2 px-4">
-            <SidebarTrigger className="-ml-1" />
-            <Separator
-              orientation="vertical"
-              className="mr-2 data-[orientation=vertical]:h-4"
-            />
-            <Breadcrumb>
-              <BreadcrumbList>
-                <BreadcrumbItem>
-                  <BreadcrumbPage>Dashboard</BreadcrumbPage>
-                </BreadcrumbItem>
-              </BreadcrumbList>
-            </Breadcrumb>
-          </div>
-        </header>
+    <ProtectedRoute>
+      <SidebarProvider>
+        <AppSidebar />
+        <SidebarInset>
+          <header className="flex h-16 shrink-0 items-center gap-2 border-b">
+            <div className="flex items-center gap-2 px-4">
+              <SidebarTrigger className="-ml-1" />
+              <Separator
+                orientation="vertical"
+                className="mr-2 data-[orientation=vertical]:h-4"
+              />
+              <Breadcrumb>
+                <BreadcrumbList>
+                  <BreadcrumbItem>
+                    <BreadcrumbPage>Dashboard</BreadcrumbPage>
+                  </BreadcrumbItem>
+                </BreadcrumbList>
+              </Breadcrumb>
+            </div>
+          </header>
 
-        <div className="flex flex-1 flex-col gap-6 p-6">
-          {/* Welcome Section */}
-          <div>
-            <h1 className="text-2xl font-bold tracking-tight">Welcome back!</h1>
-            <p className="text-muted-foreground">
-              Here&apos;s an overview of your CRM activity.
-            </p>
-          </div>
+          <div className="flex flex-1 flex-col gap-6 p-6">
+            {/* Welcome Section */}
+            <div>
+              <h1 className="text-2xl font-bold tracking-tight">
+                Welcome back{user?.displayName ? `, ${user.displayName}` : ""}!
+              </h1>
+              <p className="text-muted-foreground">
+                Here&apos;s an overview of your CRM activity.
+              </p>
+            </div>
 
-          {/* Stats Cards */}
-          <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
-            <StatsCard
-              title="Total Leads"
-              value="248"
-              description="All time leads"
-              icon={UserPlus}
-              trend={{ value: 12, isPositive: true }}
-            />
-            <StatsCard
-              title="Active Contacts"
-              value="1,429"
-              description="In your database"
-              icon={Users}
-              trend={{ value: 8, isPositive: true }}
-            />
-            <StatsCard
-              title="Calls Today"
-              value="24"
-              description="12 completed"
-              icon={Phone}
-            />
-            <StatsCard
-              title="Conversion Rate"
-              value="24.5%"
-              description="This month"
-              icon={TrendingUp}
-              trend={{ value: 3.2, isPositive: true }}
-            />
-          </div>
+            {/* Stats Cards */}
+            <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-4">
+              <StatsCard
+                title="Total Leads"
+                value="248"
+                description="All time leads"
+                icon={UserPlus}
+                trend={{ value: 12, isPositive: true }}
+              />
+              <StatsCard
+                title="Active Contacts"
+                value="1,429"
+                description="In your database"
+                icon={Users}
+                trend={{ value: 8, isPositive: true }}
+              />
+              <StatsCard
+                title="Calls Today"
+                value="24"
+                description="12 completed"
+                icon={Phone}
+              />
+              <StatsCard
+                title="Conversion Rate"
+                value="24.5%"
+                description="This month"
+                icon={TrendingUp}
+                trend={{ value: 3.2, isPositive: true }}
+              />
+            </div>
 
-          {/* Main Content Grid */}
-          <div className="grid gap-6 lg:grid-cols-3">
-            {/* Recent Leads Table */}
-            <div className="lg:col-span-2 rounded-xl border bg-card shadow-sm">
-              <div className="flex items-center justify-between p-6 pb-4">
-                <div>
-                  <h2 className="text-lg font-semibold">Recent Leads</h2>
-                  <p className="text-sm text-muted-foreground">
-                    Latest leads added to the system
+            {/* Main Content Grid */}
+            <div className="grid gap-6 lg:grid-cols-3">
+              {/* Recent Leads Table */}
+              <div className="lg:col-span-2 rounded-xl border bg-card shadow-sm">
+                <div className="flex items-center justify-between p-6 pb-4">
+                  <div>
+                    <h2 className="text-lg font-semibold">Recent Leads</h2>
+                    <p className="text-sm text-muted-foreground">
+                      Latest leads added to the system
+                    </p>
+                  </div>
+                  <a
+                    href="/dashboard/leads"
+                    className="text-sm font-medium text-primary hover:underline"
+                  >
+                    View all →
+                  </a>
+                </div>
+                <Table>
+                  <TableHeader>
+                    <TableRow>
+                      <TableHead>Name</TableHead>
+                      <TableHead className="hidden md:table-cell">
+                        Source
+                      </TableHead>
+                      <TableHead>Status</TableHead>
+                      <TableHead className="hidden sm:table-cell">
+                        Date
+                      </TableHead>
+                    </TableRow>
+                  </TableHeader>
+                  <TableBody>
+                    {recentLeads.map((lead) => (
+                      <TableRow
+                        key={lead.id}
+                        className="cursor-pointer hover:bg-muted/50"
+                      >
+                        <TableCell>
+                          <div>
+                            <p className="font-medium">{lead.name}</p>
+                            <p className="text-sm text-muted-foreground">
+                              {lead.email}
+                            </p>
+                          </div>
+                        </TableCell>
+                        <TableCell className="hidden md:table-cell">
+                          {lead.source}
+                        </TableCell>
+                        <TableCell>
+                          <Badge
+                            variant="secondary"
+                            className={statusColors[lead.status]}
+                          >
+                            {lead.status}
+                          </Badge>
+                        </TableCell>
+                        <TableCell className="hidden sm:table-cell text-muted-foreground">
+                          {lead.date}
+                        </TableCell>
+                      </TableRow>
+                    ))}
+                  </TableBody>
+                </Table>
+              </div>
+
+              {/* Upcoming Activities */}
+              <div className="rounded-xl border bg-card shadow-sm">
+                <div className="p-6 pb-4">
+                  <div className="flex items-center gap-2">
+                    <Calendar className="h-5 w-5 text-primary" />
+                    <h2 className="text-lg font-semibold">
+                      Today&apos;s Activities
+                    </h2>
+                  </div>
+                  <p className="text-sm text-muted-foreground mt-1">
+                    Scheduled for today
                   </p>
                 </div>
-                <a
-                  href="/dashboard/leads"
-                  className="text-sm font-medium text-primary hover:underline"
-                >
-                  View all →
-                </a>
-              </div>
-              <Table>
-                <TableHeader>
-                  <TableRow>
-                    <TableHead>Name</TableHead>
-                    <TableHead className="hidden md:table-cell">
-                      Source
-                    </TableHead>
-                    <TableHead>Status</TableHead>
-                    <TableHead className="hidden sm:table-cell">Date</TableHead>
-                  </TableRow>
-                </TableHeader>
-                <TableBody>
-                  {recentLeads.map((lead) => (
-                    <TableRow
-                      key={lead.id}
-                      className="cursor-pointer hover:bg-muted/50"
-                    >
-                      <TableCell>
-                        <div>
-                          <p className="font-medium">{lead.name}</p>
-                          <p className="text-sm text-muted-foreground">
-                            {lead.email}
-                          </p>
-                        </div>
-                      </TableCell>
-                      <TableCell className="hidden md:table-cell">
-                        {lead.source}
-                      </TableCell>
-                      <TableCell>
-                        <Badge
-                          variant="secondary"
-                          className={statusColors[lead.status]}
-                        >
-                          {lead.status}
-                        </Badge>
-                      </TableCell>
-                      <TableCell className="hidden sm:table-cell text-muted-foreground">
-                        {lead.date}
-                      </TableCell>
-                    </TableRow>
-                  ))}
-                </TableBody>
-              </Table>
-            </div>
-
-            {/* Upcoming Activities */}
-            <div className="rounded-xl border bg-card shadow-sm">
-              <div className="p-6 pb-4">
-                <div className="flex items-center gap-2">
-                  <Calendar className="h-5 w-5 text-primary" />
-                  <h2 className="text-lg font-semibold">
-                    Today&apos;s Activities
-                  </h2>
-                </div>
-                <p className="text-sm text-muted-foreground mt-1">
-                  Scheduled for today
-                </p>
-              </div>
-              <div className="px-6 pb-6 space-y-4">
-                {upcomingActivities.map((activity) => (
-                  <div
-                    key={activity.id}
-                    className="flex items-start gap-3 p-3 rounded-lg bg-muted/50 hover:bg-muted transition-colors cursor-pointer"
-                  >
+                <div className="px-6 pb-6 space-y-4">
+                  {upcomingActivities.map((activity) => (
                     <div
-                      className={`mt-1 h-2 w-2 rounded-full ${activityTypeColors[activity.type]}`}
-                    />
-                    <div className="flex-1 min-w-0">
-                      <p className="font-medium text-sm">{activity.title}</p>
-                      <p className="text-xs text-muted-foreground">
-                        {activity.lead}
-                      </p>
+                      key={activity.id}
+                      className="flex items-start gap-3 p-3 rounded-lg bg-muted/50 hover:bg-muted transition-colors cursor-pointer"
+                    >
+                      <div
+                        className={`mt-1 h-2 w-2 rounded-full ${activityTypeColors[activity.type]}`}
+                      />
+                      <div className="flex-1 min-w-0">
+                        <p className="font-medium text-sm">{activity.title}</p>
+                        <p className="text-xs text-muted-foreground">
+                          {activity.lead}
+                        </p>
+                      </div>
+                      <div className="flex items-center gap-1 text-xs text-muted-foreground">
+                        <Clock className="h-3 w-3" />
+                        {activity.time}
+                      </div>
                     </div>
-                    <div className="flex items-center gap-1 text-xs text-muted-foreground">
-                      <Clock className="h-3 w-3" />
-                      {activity.time}
-                    </div>
-                  </div>
-                ))}
+                  ))}
+                  <a
+                    href="/dashboard/activities"
+                    className="block text-center text-sm font-medium text-primary hover:underline pt-2"
+                  >
+                    View all activities →
+                  </a>
+                </div>
+              </div>
+            </div>
+
+            {/* Quick Actions */}
+            <div className="rounded-xl border bg-gradient-to-r from-primary/10 via-primary/5 to-transparent p-6">
+              <h2 className="text-lg font-semibold mb-4">Quick Actions</h2>
+              <div className="flex flex-wrap gap-3">
                 <a
-                  href="/dashboard/activities"
-                  className="block text-center text-sm font-medium text-primary hover:underline pt-2"
+                  href="/dashboard/leads/new"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-primary-foreground font-medium text-sm hover:bg-primary/90 transition-colors"
                 >
-                  View all activities →
+                  <UserPlus className="h-4 w-4" />
+                  Add New Lead
+                </a>
+                <a
+                  href="/dashboard/activities/calls"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary text-secondary-foreground font-medium text-sm hover:bg-secondary/80 transition-colors"
+                >
+                  <Phone className="h-4 w-4" />
+                  Log a Call
+                </a>
+                <a
+                  href="/dashboard/activities/meetings"
+                  className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary text-secondary-foreground font-medium text-sm hover:bg-secondary/80 transition-colors"
+                >
+                  <Calendar className="h-4 w-4" />
+                  Schedule Meeting
                 </a>
               </div>
             </div>
           </div>
-
-          {/* Quick Actions */}
-          <div className="rounded-xl border bg-gradient-to-r from-primary/10 via-primary/5 to-transparent p-6">
-            <h2 className="text-lg font-semibold mb-4">Quick Actions</h2>
-            <div className="flex flex-wrap gap-3">
-              <a
-                href="/dashboard/leads/new"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-primary text-primary-foreground font-medium text-sm hover:bg-primary/90 transition-colors"
-              >
-                <UserPlus className="h-4 w-4" />
-                Add New Lead
-              </a>
-              <a
-                href="/dashboard/activities/calls"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary text-secondary-foreground font-medium text-sm hover:bg-secondary/80 transition-colors"
-              >
-                <Phone className="h-4 w-4" />
-                Log a Call
-              </a>
-              <a
-                href="/dashboard/activities/meetings"
-                className="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-secondary text-secondary-foreground font-medium text-sm hover:bg-secondary/80 transition-colors"
-              >
-                <Calendar className="h-4 w-4" />
-                Schedule Meeting
-              </a>
-            </div>
-          </div>
-        </div>
-      </SidebarInset>
-    </SidebarProvider>
+        </SidebarInset>
+      </SidebarProvider>
+    </ProtectedRoute>
   );
 }

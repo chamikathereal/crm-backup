@@ -11,9 +11,11 @@ import {
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import Image from "next/image";
-import { useLogin } from "@/lib/api/auth-resource/auth-resource";
+import { useAuth } from "@/components/providers/auth-provider";
 import Link from "next/link";
-import { LoaderCircle } from "lucide-react";
+import { LoaderCircle, AlertCircle } from "lucide-react";
+import { useState } from "react";
+import { toast } from "sonner";
 
 export function LoginForm({
   className,
@@ -24,17 +26,38 @@ export function LoginForm({
   hideSocialLogins?: boolean;
   hideRegister?: boolean;
 }) {
-  const login = useLogin();
+  const { login } = useAuth();
+  const [isLoading, setIsLoading] = useState(false);
+  const [error, setError] = useState<string | null>(null);
+
   const handleLogin = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
-    await login.mutateAsync({
-      data: {
-        companyId: e.currentTarget.companyId.value,
-        username: e.currentTarget.username.value,
-        password: e.currentTarget.password.value,
-      },
-    });
+    setError(null);
+    setIsLoading(true);
+
+    const formData = new FormData(e.currentTarget);
+    const companyId = formData.get("companyId") as string;
+    const username = formData.get("username") as string;
+    const password = formData.get("password") as string;
+
+    try {
+      await login(companyId, username, password);
+      toast.success("Login successful!", {
+        description: "Redirecting to dashboard...",
+      });
+    } catch (err: unknown) {
+      const errorMessage =
+        (err as { response?: { data?: { message?: string } } })?.response?.data
+          ?.message || "Invalid credentials. Please try again.";
+      setError(errorMessage);
+      toast.error("Login failed", {
+        description: errorMessage,
+      });
+    } finally {
+      setIsLoading(false);
+    }
   };
+
   return (
     <div className={cn("flex flex-col gap-6", className)} {...props}>
       <Card className="overflow-hidden p-0">
@@ -47,22 +70,34 @@ export function LoginForm({
                   Login to your MN Group CRM account
                 </p>
               </div>
+
+              {error && (
+                <div className="flex items-center gap-2 p-3 rounded-lg bg-destructive/10 text-destructive text-sm">
+                  <AlertCircle className="h-4 w-4 shrink-0" />
+                  <p>{error}</p>
+                </div>
+              )}
+
               <Field>
                 <FieldLabel htmlFor="companyId">Company ID</FieldLabel>
                 <Input
                   id="companyId"
+                  name="companyId"
                   type="text"
                   placeholder="Company ID"
                   required
+                  disabled={isLoading}
                 />
               </Field>
               <Field>
                 <FieldLabel htmlFor="username">Username</FieldLabel>
                 <Input
                   id="username"
+                  name="username"
                   type="text"
-                  placeholder="m@example.com"
+                  placeholder="username"
                   required
+                  disabled={isLoading}
                 />
               </Field>
               <Field>
@@ -75,11 +110,17 @@ export function LoginForm({
                     Forgot your password?
                   </Link>
                 </div>
-                <Input id="password" type="password" required />
+                <Input
+                  id="password"
+                  name="password"
+                  type="password"
+                  required
+                  disabled={isLoading}
+                />
               </Field>
               <Field>
-                <Button disabled={login.isPending} type="submit">
-                  {login.isPending ? (
+                <Button disabled={isLoading} type="submit" className="w-full">
+                  {isLoading ? (
                     <>
                       <LoaderCircle className="mr-2 h-4 w-4 animate-spin" />
                       Logging in...
@@ -95,7 +136,11 @@ export function LoginForm({
                     Or continue with
                   </FieldSeparator>
                   <Field className="grid grid-cols-3 gap-4">
-                    <Button variant="outline" type="button">
+                    <Button
+                      variant="outline"
+                      type="button"
+                      disabled={isLoading}
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
@@ -107,7 +152,11 @@ export function LoginForm({
                       </svg>
                       <span className="sr-only">Login with Apple</span>
                     </Button>
-                    <Button variant="outline" type="button">
+                    <Button
+                      variant="outline"
+                      type="button"
+                      disabled={isLoading}
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
@@ -119,7 +168,11 @@ export function LoginForm({
                       </svg>
                       <span className="sr-only">Login with Google</span>
                     </Button>
-                    <Button variant="outline" type="button">
+                    <Button
+                      variant="outline"
+                      type="button"
+                      disabled={isLoading}
+                    >
                       <svg
                         xmlns="http://www.w3.org/2000/svg"
                         viewBox="0 0 24 24"
