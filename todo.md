@@ -34,17 +34,17 @@
 - [x] Login page UI created (`src/app/page.tsx`)
 - [x] Login form with company ID, username, password (`src/components/login-form.tsx`)
 - [x] API integration using `useLogin` hook from orval
-- [ ] Store JWT tokens in secure storage (localStorage/cookies)
-- [ ] Implement token refresh logic using `useRefreshToken`
-- [ ] Add logout functionality
-- [ ] Protect dashboard routes (redirect to login if unauthenticated)
-- [ ] Display logged-in user info in sidebar/header
+- [x] Store JWT tokens in secure storage (`src/lib/auth-storage.ts`)
+- [x] Implement token refresh logic (`src/lib/axios.ts` interceptors)
+- [x] Add logout functionality (`src/components/nav-user.tsx`)
+- [x] Protect dashboard routes (`src/components/protected-route.tsx`)
+- [x] Display logged-in user info in sidebar/header
 
 ### Dashboard Layout
 - [x] Sidebar component created (`src/components/app-sidebar.tsx`)
 - [x] Basic dashboard page with layout (`src/app/dashboard/page.tsx`)
-- [ ] Update sidebar navigation with CRM-specific menu items
-- [ ] Add breadcrumb navigation per page
+- [x] Update sidebar navigation with CRM-specific menu items
+- [x] Add breadcrumb navigation per page
 - [ ] Implement mobile-responsive sidebar toggle
 
 ---
