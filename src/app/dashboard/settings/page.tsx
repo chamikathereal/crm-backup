@@ -22,7 +22,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import {
   useGetLeadStatuses,
   useGetLeadSources,
-  useGetAllComments,
+  useGetComments,
 } from "@/lib/api/crm-lookup-controller/crm-lookup-controller";
 import { AlertCircle } from "lucide-react";
 
@@ -41,7 +41,7 @@ export default function SettingsPage() {
     data: comments,
     isLoading: loadingComments,
     error: commentError,
-  } = useGetAllComments();
+  } = useGetComments();
 
   return (
     <ProtectedRoute>
