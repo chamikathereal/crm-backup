@@ -202,6 +202,18 @@ export interface Request {
   permissionCodes?: string[];
 }
 
+export interface OtToLeaveSettingsDTO {
+  hoursPerLeave?: number;
+  includeOt1?: boolean;
+  includeOt2?: boolean;
+  includeOt3?: boolean;
+}
+
+export interface PayrollSettingsDTO {
+  otToLeaveEnabled?: boolean;
+  otToLeave?: OtToLeaveSettingsDTO;
+}
+
 export interface LeaveRequestRequest {
   from?: string;
   to?: string;
@@ -859,72 +871,72 @@ export const AttendanceDTOOnline = {
 } as const;
 
 export type AttendanceDTOOvertimeDurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type AttendanceDTOOvertimeDuration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: AttendanceDTOOvertimeDurationUnitsItem[];
 };
 
 export type AttendanceDTOOt2DurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type AttendanceDTOOt2Duration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: AttendanceDTOOt2DurationUnitsItem[];
 };
 
 export type AttendanceDTOOt3DurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type AttendanceDTOOt3Duration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: AttendanceDTOOt3DurationUnitsItem[];
 };
 
 export type AttendanceDTOTotalWorkingTimeUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type AttendanceDTOTotalWorkingTime = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: AttendanceDTOTotalWorkingTimeUnitsItem[];
 };
 
 export type AttendanceDTOShiftDurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type AttendanceDTOShiftDuration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: AttendanceDTOShiftDurationUnitsItem[];
 };
 
@@ -1356,72 +1368,72 @@ export interface SendCode {
 }
 
 export type EmployeeLogShiftDurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type EmployeeLogShiftDuration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: EmployeeLogShiftDurationUnitsItem[];
 };
 
 export type EmployeeLogTotalWorkingTimeUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type EmployeeLogTotalWorkingTime = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: EmployeeLogTotalWorkingTimeUnitsItem[];
 };
 
 export type EmployeeLogOvertimeDurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type EmployeeLogOvertimeDuration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: EmployeeLogOvertimeDurationUnitsItem[];
 };
 
 export type EmployeeLogOt2DurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type EmployeeLogOt2Duration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: EmployeeLogOt2DurationUnitsItem[];
 };
 
 export type EmployeeLogOt3DurationUnitsItem = {
-  durationEstimated?: boolean;
-  timeBased?: boolean;
   dateBased?: boolean;
+  timeBased?: boolean;
+  durationEstimated?: boolean;
 };
 
 export type EmployeeLogOt3Duration = {
   seconds?: number;
-  zero?: boolean;
   nano?: number;
   negative?: boolean;
+  zero?: boolean;
   units?: EmployeeLogOt3DurationUnitsItem[];
 };
 
@@ -1561,32 +1573,32 @@ export interface Pageable {
 }
 
 export interface PageAttendanceAuditLog {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: AttendanceAuditLog[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
 export interface PageableObject {
-  paged?: boolean;
-  unpaged?: boolean;
-  pageNumber?: number;
-  pageSize?: number;
   offset?: number;
   sort?: SortObject;
+  pageNumber?: number;
+  pageSize?: number;
+  unpaged?: boolean;
+  paged?: boolean;
 }
 
 export interface SortObject {
+  empty?: boolean;
   sorted?: boolean;
   unsorted?: boolean;
-  empty?: boolean;
 }
 
 /**
@@ -2060,16 +2072,16 @@ export interface SalaryDTO {
 }
 
 export interface PageSalaryDTO {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: SalaryDTO[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2197,44 +2209,44 @@ export interface LeaveRequestResponse {
 }
 
 export interface PageLeaveRequestResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: LeaveRequestResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
 export interface PageLeaveBalanceResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: LeaveBalanceResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
 export interface PageHolidayResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: HolidayResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2261,16 +2273,16 @@ export interface GradeResponse {
 }
 
 export interface PageGradeResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: GradeResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2280,16 +2292,16 @@ export interface UserNameAndNo {
 }
 
 export interface PageEmployeeDTO {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: EmployeeDTO[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2333,16 +2345,16 @@ export interface EmployeeRosterRequest {
 }
 
 export interface PageEmployeeRosterResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: EmployeeRosterResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2456,16 +2468,16 @@ export interface SystemInsights {
 }
 
 export interface PageCustomerCompanyResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: CustomerCompanyResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2627,16 +2639,16 @@ export interface ClassificationResponse {
 }
 
 export interface PageClassificationResponse {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: ClassificationResponse[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
@@ -2653,16 +2665,16 @@ export interface Bank {
 }
 
 export interface PageRequestAudit {
-  totalElements?: number;
   totalPages?: number;
-  first?: boolean;
-  last?: boolean;
-  numberOfElements?: number;
-  pageable?: PageableObject;
+  totalElements?: number;
   size?: number;
   content?: RequestAudit[];
   number?: number;
   sort?: SortObject;
+  pageable?: PageableObject;
+  first?: boolean;
+  last?: boolean;
+  numberOfElements?: number;
   empty?: boolean;
 }
 
