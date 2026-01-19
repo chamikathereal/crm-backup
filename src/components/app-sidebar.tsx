@@ -2,20 +2,19 @@
 
 import * as React from "react";
 import {
-  BookOpen,
-  Bot,
-  Command,
-  Frame,
-  LifeBuoy,
-  Map,
-  PieChart,
-  Send,
-  Settings2,
-  SquareTerminal,
+  LayoutDashboard,
+  Users,
+  UserPlus,
+  Phone,
+  Calendar,
+  BarChart3,
+  Settings,
+  HelpCircle,
+  MessageSquare,
 } from "lucide-react";
+import Link from "next/link";
 
 import { NavMain } from "@/components/nav-main";
-import { NavProjects } from "@/components/nav-projects";
 import { NavSecondary } from "@/components/nav-secondary";
 import { NavUser } from "@/components/nav-user";
 import {
@@ -28,95 +27,111 @@ import {
   SidebarMenuItem,
 } from "@/components/ui/sidebar";
 
-const data = {
+const crmNavigation = {
   user: {
-    name: "shadcn",
-    email: "m@example.com",
-    avatar: "/avatars/shadcn.jpg",
+    name: "CRM User",
+    email: "user@mngroup.com",
+    avatar: "",
   },
   navMain: [
     {
-      title: "Playground",
-      url: "#",
-      icon: SquareTerminal,
+      title: "Dashboard",
+      url: "/dashboard",
+      icon: LayoutDashboard,
       isActive: true,
+    },
+    {
+      title: "Leads",
+      url: "/dashboard/leads",
+      icon: UserPlus,
       items: [
         {
-          title: "History",
-          url: "#",
+          title: "All Leads",
+          url: "/dashboard/leads",
         },
         {
-          title: "Starred",
-          url: "#",
+          title: "New Lead",
+          url: "/dashboard/leads/new",
         },
         {
-          title: "Settings",
-          url: "#",
+          title: "My Leads",
+          url: "/dashboard/leads/my",
         },
       ],
     },
     {
-      title: "Models",
-      url: "#",
-      icon: Bot,
+      title: "Contacts",
+      url: "/dashboard/contacts",
+      icon: Users,
       items: [
         {
-          title: "Genesis",
-          url: "#",
+          title: "All Contacts",
+          url: "/dashboard/contacts",
         },
         {
-          title: "Explorer",
-          url: "#",
-        },
-        {
-          title: "Quantum",
-          url: "#",
+          title: "New Contact",
+          url: "/dashboard/contacts/new",
         },
       ],
     },
     {
-      title: "Documentation",
-      url: "#",
-      icon: BookOpen,
+      title: "Activities",
+      url: "/dashboard/activities",
+      icon: Calendar,
       items: [
         {
-          title: "Introduction",
-          url: "#",
+          title: "All Activities",
+          url: "/dashboard/activities",
         },
         {
-          title: "Get Started",
-          url: "#",
+          title: "Calls",
+          url: "/dashboard/activities/calls",
         },
         {
-          title: "Tutorials",
-          url: "#",
+          title: "Meetings",
+          url: "/dashboard/activities/meetings",
         },
         {
-          title: "Changelog",
-          url: "#",
+          title: "Tasks",
+          url: "/dashboard/activities/tasks",
+        },
+      ],
+    },
+    {
+      title: "Reports",
+      url: "/dashboard/reports",
+      icon: BarChart3,
+      items: [
+        {
+          title: "Lead Analytics",
+          url: "/dashboard/reports/leads",
+        },
+        {
+          title: "Activity Reports",
+          url: "/dashboard/reports/activities",
+        },
+        {
+          title: "Performance",
+          url: "/dashboard/reports/performance",
         },
       ],
     },
     {
       title: "Settings",
-      url: "#",
-      icon: Settings2,
+      url: "/dashboard/settings",
+      icon: Settings,
       items: [
         {
-          title: "General",
-          url: "#",
+          title: "Lead Sources",
+          url: "/dashboard/settings/sources",
         },
         {
-          title: "Team",
-          url: "#",
+          title: "Lead Statuses",
+          url: "/dashboard/settings/statuses",
         },
         {
-          title: "Billing",
-          url: "#",
-        },
-        {
-          title: "Limits",
-          url: "#",
+          title: "Templates",
+          url: "/dashboard/settings/templates",
         },
       ],
     },
@@ -125,29 +140,12 @@ const data = {
     {
       title: "Support",
       url: "#",
-      icon: LifeBuoy,
+      icon: HelpCircle,
     },
     {
       title: "Feedback",
       url: "#",
-      icon: Send,
-    },
-  ],
-  projects: [
-    {
-      name: "Design Engineering",
-      url: "#",
-      icon: Frame,
-    },
-    {
-      name: "Sales & Marketing",
-      url: "#",
-      icon: PieChart,
-    },
-    {
-      name: "Travel",
-      url: "#",
-      icon: Map,
+      icon: MessageSquare,
     },
   ],
 };
@@ -159,26 +157,27 @@ export function AppSidebar({ ...props }: React.ComponentProps<typeof Sidebar>) {
         <SidebarMenu>
           <SidebarMenuItem>
             <SidebarMenuButton size="lg" asChild>
-              <a href="#">
-                <div className="bg-sidebar-primary text-sidebar-primary-foreground flex aspect-square size-8 items-center justify-center rounded-lg">
-                  <Command className="size-4" />
+              <Link href="/dashboard">
+                <div className="bg-gradient-to-br from-blue-600 to-indigo-600 text-white flex aspect-square size-8 items-center justify-center rounded-lg shadow-md">
+                  <Phone className="size-4" />
                 </div>
                 <div className="grid flex-1 text-left text-sm leading-tight">
-                  <span className="truncate font-medium">MN Group</span>
-                  <span className="truncate text-xs">CRM</span>
+                  <span className="truncate font-semibold">MN Group</span>
+                  <span className="truncate text-xs text-muted-foreground">
+                    CRM System
+                  </span>
                 </div>
-              </a>
+              </Link>
             </SidebarMenuButton>
           </SidebarMenuItem>
         </SidebarMenu>
       </SidebarHeader>
       <SidebarContent>
-        <NavMain items={data.navMain} />
-        <NavProjects projects={data.projects} />
-        <NavSecondary items={data.navSecondary} className="mt-auto" />
+        <NavMain items={crmNavigation.navMain} />
+        <NavSecondary items={crmNavigation.navSecondary} className="mt-auto" />
       </SidebarContent>
       <SidebarFooter>
-        <NavUser user={data.user} />
+        <NavUser user={crmNavigation.user} />
       </SidebarFooter>
     </Sidebar>
   );
