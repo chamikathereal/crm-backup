@@ -13,24 +13,16 @@ import {
   SelectTrigger,
   SelectValue,
 } from "@/components/ui/select";
+import { Skeleton } from "@/components/ui/skeleton";
 import { Loader2 } from "lucide-react";
 import { toast } from "sonner";
+import { useGetLeadSources } from "@/lib/api/crm-lookup-controller/crm-lookup-controller";
 
 interface ContactFormProps {
   initialData?: ContactFormData;
   isEditing?: boolean;
   contactId?: number;
 }
-
-const sources = [
-  "Website",
-  "Referral",
-  "Social Media",
-  "Cold Call",
-  "Trade Show",
-  "LinkedIn",
-  "Other",
-];
 
 export function ContactForm({
   initialData,
@@ -39,6 +31,10 @@ export function ContactForm({
 }: ContactFormProps) {
   const router = useRouter();
   const [isSubmitting, setIsSubmitting] = useState(false);
+
+  // Fetch lead sources from backend API
+  const { data: leadSources, isLoading: isLoadingSources } =
+    useGetLeadSources();
 
   const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
@@ -56,7 +52,7 @@ export function ContactForm({
       notes: (formData.get("notes") as string) || undefined,
     };
 
-    // Simulate API call
+    // TODO: Replace with actual API call when endpoint is available
     await new Promise((resolve) => setTimeout(resolve, 1000));
 
     toast.success(isEditing ? "Contact updated" : "Contact created", {
@@ -152,22 +148,33 @@ export function ContactForm({
           </div>
           <Field>
             <FieldLabel htmlFor="source">Lead Source</FieldLabel>
-            <Select
-              name="source"
-              defaultValue={initialData?.source}
-              disabled={isSubmitting}
-            >
-              <SelectTrigger>
-                <SelectValue placeholder="Select source" />
-              </SelectTrigger>
-              <SelectContent>
-                {sources.map((source) => (
-                  <SelectItem key={source} value={source}>
-                    {source}
-                  </SelectItem>
-                ))}
-              </SelectContent>
-            </Select>
+            {isLoadingSources ? (
+              <Skeleton className="h-10 w-full" />
+            ) : (
+              <Select
+                name="source"
+                defaultValue={initialData?.source}
+                disabled={isSubmitting}
+              >
+                <SelectTrigger>
+                  <SelectValue placeholder="Select source" />
+                </SelectTrigger>
+                <SelectContent>
+                  {leadSources && leadSources.length > 0 ? (
+                    leadSources.map((source) => (
+                      <SelectItem
+                        key={source.id}
+                        value={source.name || String(source.id)}
+                      >
+                        {source.name}
+                      </SelectItem>
+                    ))
+                  ) : (
+                    <SelectItem value="other">Other</SelectItem>
+                  )}
+                </SelectContent>
+              </Select>
+            )}
           </Field>
         </FieldGroup>
       </div>
