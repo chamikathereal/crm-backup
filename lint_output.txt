@@ -3,15 +3,14 @@
 > eslint
 
 
-E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\companies\[id]\page.tsx
-  34:9   warning  'router' is assigned a value but never used  @typescript-eslint/no-unused-vars
-  51:37  error    Unexpected any. Specify a different type     @typescript-eslint/no-explicit-any
-
-E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\companies\new\page.tsx
-  31:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
-
 E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\contacts\page.tsx
   25:33  warning  'ContactStatus' is defined but never used  @typescript-eslint/no-unused-vars
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\page.tsx
+   8:3   warning  'BreadcrumbLink' is defined but never used       @typescript-eslint/no-unused-vars
+  11:3   warning  'BreadcrumbSeparator' is defined but never used  @typescript-eslint/no-unused-vars
+  22:3   warning  'CardContent' is defined but never used          @typescript-eslint/no-unused-vars
+  31:10  warning  'Button' is defined but never used               @typescript-eslint/no-unused-vars
 
 E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\components\crm\contact-form.tsx
   30:3  warning  'contactId' is defined but never used  @typescript-eslint/no-unused-vars
@@ -1850,6 +1849,6 @@ E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\user-account
   603 |   return query;
   604 | }  react-hooks/immutability
 
-Γ£û 195 problems (144 errors, 51 warnings)
+Γ£û 196 problems (142 errors, 54 warnings)
   0 errors and 48 warnings potentially fixable with the `--fix` option.
 
