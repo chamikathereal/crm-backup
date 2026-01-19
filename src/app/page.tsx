@@ -1,8 +1,11 @@
+import { LoginForm } from "@/components/login-form";
 
-export default function Home() {
+export default function LoginPage() {
   return (
-    <div className="flex min-h-screen flex-col items-center justify-between p-24">
-      <h1 className="text-4xl font-bold">Welcome to crm</h1>
+    <div className="bg-muted flex min-h-svh flex-col items-center justify-center p-6 md:p-10">
+      <div className="w-full max-w-sm md:max-w-4xl">
+        <LoginForm hideRegister hideSocialLogins />
+      </div>
     </div>
   );
 }
