@@ -1,0 +1,1855 @@
+
+> crm@0.1.0 lint
+> eslint
+
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\companies\[id]\page.tsx
+  34:9   warning  'router' is assigned a value but never used  @typescript-eslint/no-unused-vars
+  51:37  error    Unexpected any. Specify a different type     @typescript-eslint/no-explicit-any
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\companies\new\page.tsx
+  31:37  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\app\dashboard\contacts\page.tsx
+  25:33  warning  'ContactStatus' is defined but never used  @typescript-eslint/no-unused-vars
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\components\crm\contact-form.tsx
+  30:3  warning  'contactId' is defined but never used  @typescript-eslint/no-unused-vars
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\additional-documents-resource\additional-documents-resource.ts
+  117:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\additional-documents-resource\additional-documents-resource.ts:117:3
+  115 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  116 |
+> 117 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  118 |
+  119 |   return query;
+  120 | }  react-hooks/immutability
+  315:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\additional-documents-resource\additional-documents-resource.ts:315:3
+  313 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  314 |
+> 315 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  316 |
+  317 |   return query;
+  318 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts
+  122:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:122:3
+  120 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  121 |
+> 122 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  123 |
+  124 |   return query;
+  125 | }  react-hooks/immutability
+  207:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:207:3
+  205 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  206 |
+> 207 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  208 |
+  209 |   return query;
+  210 | }  react-hooks/immutability
+  292:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:292:3
+  290 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  291 |
+> 292 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  293 |
+  294 |   return query;
+  295 | }  react-hooks/immutability
+  378:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:378:3
+  376 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  377 |
+> 378 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  379 |
+  380 |   return query;
+  381 | }  react-hooks/immutability
+  463:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:463:3
+  461 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  462 |
+> 463 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  464 |
+  465 |   return query;
+  466 | }  react-hooks/immutability
+  549:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:549:3
+  547 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  548 |
+> 549 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  550 |
+  551 |   return query;
+  552 | }  react-hooks/immutability
+  635:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:635:3
+  633 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  634 |
+> 635 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  636 |
+  637 |   return query;
+  638 | }  react-hooks/immutability
+  720:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:720:3
+  718 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  719 |
+> 720 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  721 |
+  722 |   return query;
+  723 | }  react-hooks/immutability
+  806:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:806:3
+  804 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  805 |
+> 806 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  807 |
+  808 |   return query;
+  809 | }  react-hooks/immutability
+  892:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:892:3
+  890 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  891 |
+> 892 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  893 |
+  894 |   return query;
+  895 | }  react-hooks/immutability
+  977:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-audit-resource\attendance-audit-resource.ts:977:3
+  975 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  976 |
+> 977 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  978 |
+  979 |   return query;
+  980 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts
+   124:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:124:3
+  122 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  123 |
+> 124 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  125 |
+  126 |   return query;
+  127 | }          react-hooks/immutability
+   492:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:492:3
+  490 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  491 |
+> 492 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  493 |
+  494 |   return query;
+  495 | }          react-hooks/immutability
+   701:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:701:3
+  699 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  700 |
+> 701 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  702 |
+  703 |   return query;
+  704 | }          react-hooks/immutability
+   786:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:786:3
+  784 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  785 |
+> 786 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  787 |
+  788 |   return query;
+  789 | }          react-hooks/immutability
+   885:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:885:3
+  883 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  884 |
+> 885 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  886 |
+  887 |   return query;
+  888 | }          react-hooks/immutability
+   977:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:977:3
+  975 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  976 |
+> 977 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  978 |
+  979 |   return query;
+  980 | }          react-hooks/immutability
+  1069:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:1069:3
+  1067 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1068 |
+> 1069 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1070 |
+  1071 |   return query;
+  1072 | }  react-hooks/immutability
+  1154:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:1154:3
+  1152 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1153 |
+> 1154 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1155 |
+  1156 |   return query;
+  1157 | }  react-hooks/immutability
+  1240:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\attendance-resource\attendance-resource.ts:1240:3
+  1238 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1239 |
+> 1240 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1241 |
+  1242 |   return query;
+  1243 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\branch-bank-controller\branch-bank-controller.ts
+  113:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\branch-bank-controller\branch-bank-controller.ts:113:3
+  111 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  112 |
+> 113 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  114 |
+  115 |   return query;
+  116 | }  react-hooks/immutability
+  198:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\branch-bank-controller\branch-bank-controller.ts:198:3
+  196 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  197 |
+> 198 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  199 |
+  200 |   return query;
+  201 | }  react-hooks/immutability
+  283:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\branch-bank-controller\branch-bank-controller.ts:283:3
+  281 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  282 |
+> 283 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  284 |
+  285 |   return query;
+  286 | }  react-hooks/immutability
+  368:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\branch-bank-controller\branch-bank-controller.ts:368:3
+  366 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  367 |
+> 368 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  369 |
+  370 |   return query;
+  371 | }  react-hooks/immutability
+  453:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\branch-bank-controller\branch-bank-controller.ts:453:3
+  451 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  452 |
+> 453 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  454 |
+  455 |   return query;
+  456 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\classification-resource\classification-resource.ts
+  122:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\classification-resource\classification-resource.ts:122:3
+  120 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  121 |
+> 122 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  123 |
+  124 |   return query;
+  125 | }  react-hooks/immutability
+  323:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\classification-resource\classification-resource.ts:323:3
+  321 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  322 |
+> 323 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  324 |
+  325 |   return query;
+  326 | }  react-hooks/immutability
+  467:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\classification-resource\classification-resource.ts:467:3
+  465 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  466 |
+> 467 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  468 |
+  469 |   return query;
+  470 | }  react-hooks/immutability
+  553:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\classification-resource\classification-resource.ts:553:3
+  551 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  552 |
+> 553 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  554 |
+  555 |   return query;
+  556 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\company-controller\company-controller.ts
+  119:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\company-controller\company-controller.ts:119:3
+  117 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  118 |
+> 119 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  120 |
+  121 |   return query;
+  122 | }  react-hooks/immutability
+  321:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\company-controller\company-controller.ts:321:3
+  319 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  320 |
+> 321 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  322 |
+  323 |   return query;
+  324 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts
+  188:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:188:3
+  186 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  187 |
+> 188 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  189 |
+  190 |   return query;
+  191 | }  react-hooks/immutability
+  274:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:274:3
+  272 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  273 |
+> 274 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  275 |
+  276 |   return query;
+  277 | }  react-hooks/immutability
+  359:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:359:3
+  357 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  358 |
+> 359 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  360 |
+  361 |   return query;
+  362 | }  react-hooks/immutability
+  452:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:452:3
+  450 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  451 |
+> 452 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  453 |
+  454 |   return query;
+  455 | }  react-hooks/immutability
+  538:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:538:3
+  536 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  537 |
+> 538 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  539 |
+  540 |   return query;
+  541 | }  react-hooks/immutability
+  623:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:623:3
+  621 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  622 |
+> 623 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  624 |
+  625 |   return query;
+  626 | }  react-hooks/immutability
+  709:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:709:3
+  707 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  708 |
+> 709 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  710 |
+  711 |   return query;
+  712 | }  react-hooks/immutability
+  795:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\contract-salary-controller\contract-salary-controller.ts:795:3
+  793 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  794 |
+> 795 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  796 |
+  797 |   return query;
+  798 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\crm-lookup-controller\crm-lookup-controller.ts
+  113:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\crm-lookup-controller\crm-lookup-controller.ts:113:3
+  111 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  112 |
+> 113 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  114 |
+  115 |   return query;
+  116 | }  react-hooks/immutability
+  198:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\crm-lookup-controller\crm-lookup-controller.ts:198:3
+  196 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  197 |
+> 198 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  199 |
+  200 |   return query;
+  201 | }  react-hooks/immutability
+  283:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\crm-lookup-controller\crm-lookup-controller.ts:283:3
+  281 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  282 |
+> 283 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  284 |
+  285 |   return query;
+  286 | }  react-hooks/immutability
+  368:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\crm-lookup-controller\crm-lookup-controller.ts:368:3
+  366 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  367 |
+> 368 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  369 |
+  370 |   return query;
+  371 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-incentive-resource\customer-company-incentive-resource.ts
+  117:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-incentive-resource\customer-company-incentive-resource.ts:117:3
+  115 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  116 |
+> 117 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  118 |
+  119 |   return query;
+  120 | }  react-hooks/immutability
+  315:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-incentive-resource\customer-company-incentive-resource.ts:315:3
+  313 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  314 |
+> 315 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  316 |
+  317 |   return query;
+  318 | }  react-hooks/immutability
+  458:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-incentive-resource\customer-company-incentive-resource.ts:458:3
+  456 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  457 |
+> 458 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  459 |
+  460 |   return query;
+  461 | }  react-hooks/immutability
+  543:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-incentive-resource\customer-company-incentive-resource.ts:543:3
+  541 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  542 |
+> 543 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  544 |
+  545 |   return query;
+  546 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-resource\customer-company-resource.ts
+  122:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-resource\customer-company-resource.ts:122:3
+  120 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  121 |
+> 122 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  123 |
+  124 |   return query;
+  125 | }  react-hooks/immutability
+  378:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-resource\customer-company-resource.ts:378:3
+  376 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  377 |
+> 378 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  379 |
+  380 |   return query;
+  381 | }  react-hooks/immutability
+  522:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-resource\customer-company-resource.ts:522:3
+  520 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  521 |
+> 522 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  523 |
+  524 |   return query;
+  525 | }  react-hooks/immutability
+  608:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\customer-company-resource\customer-company-resource.ts:608:3
+  606 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  607 |
+> 608 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  609 |
+  610 |   return query;
+  611 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\dashboard-resource\dashboard-resource.ts
+  112:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\dashboard-resource\dashboard-resource.ts:112:3
+  110 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  111 |
+> 112 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  113 |
+  114 |   return query;
+  115 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\department-resource\department-resource.ts
+  119:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\department-resource\department-resource.ts:119:3
+  117 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  118 |
+> 119 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  120 |
+  121 |   return query;
+  122 | }  react-hooks/immutability
+  320:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\department-resource\department-resource.ts:320:3
+  318 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  319 |
+> 320 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  321 |
+  322 |   return query;
+  323 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-cal-resource\employee-cal-resource.ts
+  116:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-cal-resource\employee-cal-resource.ts:116:3
+  114 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  115 |
+> 116 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  117 |
+  118 |   return query;
+  119 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-category-resource\employee-category-resource.ts
+  117:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-category-resource\employee-category-resource.ts:117:3
+  115 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  116 |
+> 117 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  118 |
+  119 |   return query;
+  120 | }  react-hooks/immutability
+  315:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-category-resource\employee-category-resource.ts:315:3
+  313 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  314 |
+> 315 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  316 |
+  317 |   return query;
+  318 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-controller\employee-controller.ts
+  124:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-controller\employee-controller.ts:124:3
+  122 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  123 |
+> 124 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  125 |
+  126 |   return query;
+  127 | }  react-hooks/immutability
+  445:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-controller\employee-controller.ts:445:3
+  443 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  444 |
+> 445 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  446 |
+  447 |   return query;
+  448 | }  react-hooks/immutability
+  601:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-controller\employee-controller.ts:601:3
+  599 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  600 |
+> 601 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  602 |
+  603 |   return query;
+  604 | }  react-hooks/immutability
+  687:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-controller\employee-controller.ts:687:3
+  685 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  686 |
+> 687 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  688 |
+  689 |   return query;
+  690 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-department-resource\employee-department-resource.ts
+  117:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-department-resource\employee-department-resource.ts:117:3
+  115 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  116 |
+> 117 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  118 |
+  119 |   return query;
+  120 | }  react-hooks/immutability
+  315:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-department-resource\employee-department-resource.ts:315:3
+  313 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  314 |
+> 315 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  316 |
+  317 |   return query;
+  318 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-loan-ledger-resource\employee-loan-ledger-resource.ts
+  175:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-loan-ledger-resource\employee-loan-ledger-resource.ts:175:3
+  173 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  174 |
+> 175 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  176 |
+  177 |   return query;
+  178 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-loan-resource\employee-loan-resource.ts
+  119:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-loan-resource\employee-loan-resource.ts:119:3
+  117 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  118 |
+> 119 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  120 |
+  121 |   return query;
+  122 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-roster-resource\employee-roster-resource.ts
+  179:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-roster-resource\employee-roster-resource.ts:179:3
+  177 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  178 |
+> 179 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  180 |
+  181 |   return query;
+  182 | }  react-hooks/immutability
+  265:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\employee-roster-resource\employee-roster-resource.ts:265:3
+  263 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  264 |
+> 265 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  266 |
+  267 |   return query;
+  268 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\generated.schemas.ts
+    92:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   129:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   290:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   299:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   308:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   318:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   327:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   336:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   345:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   357:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   486:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   495:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   504:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   539:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   548:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   703:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   794:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   838:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   852:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   866:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+   982:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1043:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1096:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1105:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1114:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1123:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1132:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1518:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1610:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1633:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1724:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1734:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1743:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1752:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1761:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1770:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1779:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1978:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  1997:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2101:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2189:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2256:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2364:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2499:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2622:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2723:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2737:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+  2766:1  warning  Unused eslint-disable directive (no problems were reported from '@typescript-eslint/no-redeclare')
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\grade-resource\grade-resource.ts
+  121:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\grade-resource\grade-resource.ts:121:3
+  119 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  120 |
+> 121 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  122 |
+  123 |   return query;
+  124 | }  react-hooks/immutability
+  264:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\grade-resource\grade-resource.ts:264:3
+  262 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  263 |
+> 264 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  265 |
+  266 |   return query;
+  267 | }  react-hooks/immutability
+  408:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\grade-resource\grade-resource.ts:408:3
+  406 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  407 |
+> 408 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  409 |
+  410 |   return query;
+  411 | }  react-hooks/immutability
+  494:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\grade-resource\grade-resource.ts:494:3
+  492 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  493 |
+> 494 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  495 |
+  496 |   return query;
+  497 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\holiday-resource\holiday-resource.ts
+  291:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\holiday-resource\holiday-resource.ts:291:3
+  289 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  290 |
+> 291 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  292 |
+  293 |   return query;
+  294 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-balance-resource\leave-balance-resource.ts
+  291:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-balance-resource\leave-balance-resource.ts:291:3
+  289 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  290 |
+> 291 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  292 |
+  293 |   return query;
+  294 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-category-resource\leave-category-resource.ts
+  117:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-category-resource\leave-category-resource.ts:117:3
+  115 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  116 |
+> 117 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  118 |
+  119 |   return query;
+  120 | }  react-hooks/immutability
+  260:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-category-resource\leave-category-resource.ts:260:3
+  258 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  259 |
+> 260 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  261 |
+  262 |   return query;
+  263 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-request-resource\leave-request-resource.ts
+  119:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-request-resource\leave-request-resource.ts:119:3
+  117 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  118 |
+> 119 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  120 |
+  121 |   return query;
+  122 | }  react-hooks/immutability
+  482:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-request-resource\leave-request-resource.ts:482:3
+  480 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  481 |
+> 482 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  483 |
+  484 |   return query;
+  485 | }  react-hooks/immutability
+  626:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\leave-request-resource\leave-request-resource.ts:626:3
+  624 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  625 |
+> 626 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  627 |
+  628 |   return query;
+  629 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts
+  189:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:189:3
+  187 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  188 |
+> 189 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  190 |
+  191 |   return query;
+  192 | }  react-hooks/immutability
+  275:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:275:3
+  273 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  274 |
+> 275 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  276 |
+  277 |   return query;
+  278 | }  react-hooks/immutability
+  360:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:360:3
+  358 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  359 |
+> 360 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  361 |
+  362 |   return query;
+  363 | }  react-hooks/immutability
+  453:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:453:3
+  451 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  452 |
+> 453 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  454 |
+  455 |   return query;
+  456 | }  react-hooks/immutability
+  539:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:539:3
+  537 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  538 |
+> 539 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  540 |
+  541 |   return query;
+  542 | }  react-hooks/immutability
+  625:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:625:3
+  623 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  624 |
+> 625 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  626 |
+  627 |   return query;
+  628 | }  react-hooks/immutability
+  710:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:710:3
+  708 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  709 |
+> 710 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  711 |
+  712 |   return query;
+  713 | }  react-hooks/immutability
+  796:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\part-time-salary-controller\part-time-salary-controller.ts:796:3
+  794 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  795 |
+> 796 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  797 |
+  798 |   return query;
+  799 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\pay-sheet-report-all\pay-sheet-report-all.ts
+  128:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\pay-sheet-report-all\pay-sheet-report-all.ts:128:3
+  126 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  127 |
+> 128 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  129 |
+  130 |   return query;
+  131 | }  react-hooks/immutability
+  214:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\pay-sheet-report-all\pay-sheet-report-all.ts:214:3
+  212 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  213 |
+> 214 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  215 |
+  216 |   return query;
+  217 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\pay-sheet-report\pay-sheet-report.ts
+  111:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\pay-sheet-report\pay-sheet-report.ts:111:3
+  109 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  110 |
+> 111 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  112 |
+  113 |   return query;
+  114 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\payroll-settings-controller\payroll-settings-controller.ts
+  116:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\payroll-settings-controller\payroll-settings-controller.ts:116:3
+  114 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  115 |
+> 116 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  117 |
+  118 |   return query;
+  119 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\permission-controller\permission-controller.ts
+  118:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\permission-controller\permission-controller.ts:118:3
+  116 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  117 |
+> 118 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  119 |
+  120 |   return query;
+  121 | }  react-hooks/immutability
+  261:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\permission-controller\permission-controller.ts:261:3
+  259 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  260 |
+> 261 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  262 |
+  263 |   return query;
+  264 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts
+   133:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:133:3
+  131 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  132 |
+> 133 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  134 |
+  135 |   return query;
+  136 | }          react-hooks/immutability
+   218:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:218:3
+  216 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  217 |
+> 218 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  219 |
+  220 |   return query;
+  221 | }          react-hooks/immutability
+   304:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:304:3
+  302 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  303 |
+> 304 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  305 |
+  306 |   return query;
+  307 | }          react-hooks/immutability
+   389:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:389:3
+  387 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  388 |
+> 389 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  390 |
+  391 |   return query;
+  392 | }          react-hooks/immutability
+   474:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:474:3
+  472 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  473 |
+> 474 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  475 |
+  476 |   return query;
+  477 | }          react-hooks/immutability
+   560:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:560:3
+  558 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  559 |
+> 560 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  561 |
+  562 |   return query;
+  563 | }          react-hooks/immutability
+   645:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:645:3
+  643 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  644 |
+> 645 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  646 |
+  647 |   return query;
+  648 | }          react-hooks/immutability
+   730:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:730:3
+  728 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  729 |
+> 730 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  731 |
+  732 |   return query;
+  733 | }          react-hooks/immutability
+   815:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:815:3
+  813 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  814 |
+> 815 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  816 |
+  817 |   return query;
+  818 | }          react-hooks/immutability
+   900:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:900:3
+  898 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  899 |
+> 900 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  901 |
+  902 |   return query;
+  903 | }          react-hooks/immutability
+   985:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:985:3
+  983 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  984 |
+> 985 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  986 |
+  987 |   return query;
+  988 | }          react-hooks/immutability
+  1070:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1070:3
+  1068 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1069 |
+> 1070 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1071 |
+  1072 |   return query;
+  1073 | }  react-hooks/immutability
+  1155:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1155:3
+  1153 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1154 |
+> 1155 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1156 |
+  1157 |   return query;
+  1158 | }  react-hooks/immutability
+  1240:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1240:3
+  1238 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1239 |
+> 1240 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1241 |
+  1242 |   return query;
+  1243 | }  react-hooks/immutability
+  1326:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1326:3
+  1324 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1325 |
+> 1326 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1327 |
+  1328 |   return query;
+  1329 | }  react-hooks/immutability
+  1411:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1411:3
+  1409 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1410 |
+> 1411 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1412 |
+  1413 |   return query;
+  1414 | }  react-hooks/immutability
+  1496:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1496:3
+  1494 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1495 |
+> 1496 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1497 |
+  1498 |   return query;
+  1499 | }  react-hooks/immutability
+  1582:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1582:3
+  1580 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1581 |
+> 1582 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1583 |
+  1584 |   return query;
+  1585 | }  react-hooks/immutability
+  1667:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1667:3
+  1665 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1666 |
+> 1667 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1668 |
+  1669 |   return query;
+  1670 | }  react-hooks/immutability
+  1752:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1752:3
+  1750 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1751 |
+> 1752 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1753 |
+  1754 |   return query;
+  1755 | }  react-hooks/immutability
+  1837:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1837:3
+  1835 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1836 |
+> 1837 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1838 |
+  1839 |   return query;
+  1840 | }  react-hooks/immutability
+  1922:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:1922:3
+  1920 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  1921 |
+> 1922 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  1923 |
+  1924 |   return query;
+  1925 | }  react-hooks/immutability
+  2007:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\request-audit-resource\request-audit-resource.ts:2007:3
+  2005 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  2006 |
+> 2007 |   query.queryKey = queryOptions.queryKey ;
+       |   ^^^^^ value cannot be modified
+  2008 |
+  2009 |   return query;
+  2010 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\role-controller\role-controller.ts
+  118:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\role-controller\role-controller.ts:118:3
+  116 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  117 |
+> 118 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  119 |
+  120 |   return query;
+  121 | }  react-hooks/immutability
+  261:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\role-controller\role-controller.ts:261:3
+  259 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  260 |
+> 261 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  262 |
+  263 |   return query;
+  264 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\roster-resource\roster-resource.ts
+  291:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\roster-resource\roster-resource.ts:291:3
+  289 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  290 |
+> 291 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  292 |
+  293 |   return query;
+  294 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-advance-resource\salary-advance-resource.ts
+  125:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-advance-resource\salary-advance-resource.ts:125:3
+  123 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  124 |
+> 125 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  126 |
+  127 |   return query;
+  128 | }  react-hooks/immutability
+  382:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-advance-resource\salary-advance-resource.ts:382:3
+  380 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  381 |
+> 382 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  383 |
+  384 |   return query;
+  385 | }  react-hooks/immutability
+  468:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-advance-resource\salary-advance-resource.ts:468:3
+  466 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  467 |
+> 468 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  469 |
+  470 |   return query;
+  471 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-resource\salary-resource.ts
+  120:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-resource\salary-resource.ts:120:3
+  118 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  119 |
+> 120 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  121 |
+  122 |   return query;
+  123 | }  react-hooks/immutability
+  318:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-resource\salary-resource.ts:318:3
+  316 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  317 |
+> 318 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  319 |
+  320 |   return query;
+  321 | }  react-hooks/immutability
+  418:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-resource\salary-resource.ts:418:3
+  416 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  417 |
+> 418 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  419 |
+  420 |   return query;
+  421 | }  react-hooks/immutability
+  518:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-resource\salary-resource.ts:518:3
+  516 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  517 |
+> 518 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  519 |
+  520 |   return query;
+  521 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-type-resource\salary-type-resource.ts
+  116:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-type-resource\salary-type-resource.ts:116:3
+  114 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  115 |
+> 116 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  117 |
+  118 |   return query;
+  119 | }  react-hooks/immutability
+  314:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\salary-type-resource\salary-type-resource.ts:314:3
+  312 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  313 |
+> 314 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  315 |
+  316 |   return query;
+  317 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\settings-resource\settings-resource.ts
+  121:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\settings-resource\settings-resource.ts:121:3
+  119 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  120 |
+> 121 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  122 |
+  123 |   return query;
+  124 | }  react-hooks/immutability
+  263:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\settings-resource\settings-resource.ts:263:3
+  261 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  262 |
+> 263 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  264 |
+  265 |   return query;
+  266 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\shifts-resource\shifts-resource.ts
+  118:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\shifts-resource\shifts-resource.ts:118:3
+  116 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  117 |
+> 118 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  119 |
+  120 |   return query;
+  121 | }  react-hooks/immutability
+  261:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\shifts-resource\shifts-resource.ts:261:3
+  259 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  260 |
+> 261 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  262 |
+  263 |   return query;
+  264 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\skills-resource\skills-resource.ts
+  116:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\skills-resource\skills-resource.ts:116:3
+  114 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  115 |
+> 116 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  117 |
+  118 |   return query;
+  119 | }  react-hooks/immutability
+  314:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\skills-resource\skills-resource.ts:314:3
+  312 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  313 |
+> 314 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  315 |
+  316 |   return query;
+  317 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\team-resource\team-resource.ts
+  118:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\team-resource\team-resource.ts:118:3
+  116 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  117 |
+> 118 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  119 |
+  120 |   return query;
+  121 | }  react-hooks/immutability
+  323:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\team-resource\team-resource.ts:323:3
+  321 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  322 |
+> 323 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  324 |
+  325 |   return query;
+  326 | }  react-hooks/immutability
+  529:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\team-resource\team-resource.ts:529:3
+  527 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  528 |
+> 529 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  530 |
+  531 |   return query;
+  532 | }  react-hooks/immutability
+  614:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\team-resource\team-resource.ts:614:3
+  612 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  613 |
+> 614 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  615 |
+  616 |   return query;
+  617 | }  react-hooks/immutability
+  699:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\team-resource\team-resource.ts:699:3
+  697 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  698 |
+> 699 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  700 |
+  701 |   return query;
+  702 | }  react-hooks/immutability
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\user-account-controller\user-account-controller.ts
+  515:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\user-account-controller\user-account-controller.ts:515:3
+  513 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  514 |
+> 515 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  516 |
+  517 |   return query;
+  518 | }  react-hooks/immutability
+  601:3  error  Error: This value cannot be modified
+
+Modifying a value returned from a hook is not allowed. Consider moving the modification into the hook where the value is constructed.
+
+E:\Projects\dart_code\mn_group_of_companies\clients\crm\src\lib\api\user-account-controller\user-account-controller.ts:601:3
+  599 |   const query = useQuery(queryOptions, queryClient) as  UseQueryResult<TData, TError> & { queryKey: DataTag<QueryKey, TData, TError> };
+  600 |
+> 601 |   query.queryKey = queryOptions.queryKey ;
+      |   ^^^^^ value cannot be modified
+  602 |
+  603 |   return query;
+  604 | }  react-hooks/immutability
+
+Γ£û 195 problems (144 errors, 51 warnings)
+  0 errors and 48 warnings potentially fixable with the `--fix` option.
+

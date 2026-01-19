@@ -7,6 +7,7 @@ import {
   Settings,
   HelpCircle,
   MessageSquare,
+  Building2,
 } from "lucide-react";
 import Link from "next/link";
 
@@ -54,7 +55,7 @@ const crmNavigation = {
     {
       title: "Companies",
       url: "/dashboard/companies",
-      icon: Building2, // You need to import Building2 first
+      icon: Building2,
     },
     {
       title: "Settings",
