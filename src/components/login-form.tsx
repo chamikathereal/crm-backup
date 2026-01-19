@@ -1,3 +1,4 @@
+"use client";
 import { cn } from "@/lib/utils";
 import { Button } from "@/components/ui/button";
 import { Card, CardContent } from "@/components/ui/card";
@@ -10,6 +11,9 @@ import {
 } from "@/components/ui/field";
 import { Input } from "@/components/ui/input";
 import Image from "next/image";
+import { useLogin } from "@/lib/api/auth-resource/auth-resource";
+import Link from "next/link";
+import { LoaderCircle } from "lucide-react";
 
 export function LoginForm({
   className,
@@ -20,11 +24,22 @@ export function LoginForm({
   hideSocialLogins?: boolean;
   hideRegister?: boolean;
 }) {
+  const login = useLogin();
+  const handleLogin = async (e: React.FormEvent<HTMLFormElement>) => {
+    e.preventDefault();
+    await login.mutateAsync({
+      data: {
+        companyId: e.currentTarget.companyId.value,
+        username: e.currentTarget.username.value,
+        password: e.currentTarget.password.value,
+      },
+    });
+  };
   return (
     <div className={cn("flex flex-col gap-6", className)} {...props}>
       <Card className="overflow-hidden p-0">
         <CardContent className="grid p-0 md:grid-cols-2">
-          <form className="p-6 md:p-8 aspect-3/4">
+          <form className="p-6 md:p-8 aspect-3/4" onSubmit={handleLogin}>
             <FieldGroup className="h-full flex flex-col justify-center">
               <div className="flex flex-col items-center gap-2 text-center">
                 <h1 className="text-2xl font-bold">Welcome back</h1>
@@ -33,10 +48,19 @@ export function LoginForm({
                 </p>
               </div>
               <Field>
-                <FieldLabel htmlFor="email">Email</FieldLabel>
+                <FieldLabel htmlFor="companyId">Company ID</FieldLabel>
                 <Input
-                  id="email"
-                  type="email"
+                  id="companyId"
+                  type="text"
+                  placeholder="Company ID"
+                  required
+                />
+              </Field>
+              <Field>
+                <FieldLabel htmlFor="username">Username</FieldLabel>
+                <Input
+                  id="username"
+                  type="text"
                   placeholder="m@example.com"
                   required
                 />
@@ -44,17 +68,26 @@ export function LoginForm({
               <Field>
                 <div className="flex items-center">
                   <FieldLabel htmlFor="password">Password</FieldLabel>
-                  <a
+                  <Link
                     href="#"
                     className="ml-auto text-sm underline-offset-2 hover:underline"
                   >
                     Forgot your password?
-                  </a>
+                  </Link>
                 </div>
                 <Input id="password" type="password" required />
               </Field>
               <Field>
-                <Button type="submit">Login</Button>
+                <Button disabled={login.isPending} type="submit">
+                  {login.isPending ? (
+                    <>
+                      <LoaderCircle className="mr-2 h-4 w-4 animate-spin" />
+                      Logging in...
+                    </>
+                  ) : (
+                    "Login"
+                  )}
+                </Button>
               </Field>
               {!hideSocialLogins && (
                 <>
