@@ -1,0 +1,5 @@
+[
+  { "title": "Contacts", "url": "/dashboard/contacts" },
+  { "title": "Companies", "url": "/dashboard/companies" },
+  { "title": "Settings", "url": "/dashboard/settings" }
+]

@@ -52,6 +52,11 @@ const crmNavigation = {
       ],
     },
     {
+      title: "Companies",
+      url: "/dashboard/companies",
+      icon: Building2, // You need to import Building2 first
+    },
+    {
       title: "Settings",
       url: "/dashboard/settings",
       icon: Settings,
