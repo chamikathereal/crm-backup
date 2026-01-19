@@ -59,9 +59,9 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
   const login = useCallback(
     async (companyId: string, username: string, password: string) => {
       try {
-        const response = await loginMutation.mutateAsync({
-          data: { companyId, username, password },
-        });
+        const response = (await loginMutation.mutateAsync({
+          data: { companyId: Number(companyId), username, password },
+        })) as any; // eslint-disable-line @typescript-eslint/no-explicit-any
 
         // Store tokens
         if (response.accessToken && response.refreshToken) {
@@ -76,7 +76,7 @@ export function AuthProvider({ children }: { children: React.ReactNode }) {
           id: response.id,
           username: response.username,
           displayName: response.displayName,
-          companyId: response.companyId,
+          companyId: String(response.companyId),
           companyName: response.companyName,
           role: response.role,
         };

@@ -47,7 +47,8 @@ export function CompanyForm({
   isLoading,
 }: CompanyFormProps) {
   const form = useForm<CompanyFormValues>({
-    resolver: zodResolver(companyFormSchema),
+    // eslint-disable-next-line @typescript-eslint/no-explicit-any
+    resolver: zodResolver(companyFormSchema) as any,
     defaultValues: {
       companyName: initialData?.companyName || "",
       email: initialData?.email || "",
@@ -59,7 +60,7 @@ export function CompanyForm({
       country: initialData?.country || "",
       classification: initialData?.classification || 0,
       grade: initialData?.grade || 0,
-      isActive: initialData?.statusId === "ACTIVE" ?? true,
+      isActive: initialData ? initialData.statusId === "ACTIVE" : true,
     },
   });
 

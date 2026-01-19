@@ -26,6 +26,11 @@ const data = [
 
 const COLORS = ["#0088FE", "#00C49F", "#FFBB28", "#FF8042", "#8884d8"];
 
+// eslint-disable-next-line @typescript-eslint/no-explicit-any
+const renderLabel = ({ name, percent }: any) => {
+  return `${name} ${(percent * 100).toFixed(0)}%`;
+};
+
 export function LeadsByStatusChart() {
   return (
     <Card className="col-span-4">
@@ -44,9 +49,7 @@ export function LeadsByStatusChart() {
                 cx="50%"
                 cy="50%"
                 labelLine={false}
-                label={({ name, percent }) =>
-                  `${name} ${(percent * 100).toFixed(0)}%`
-                }
+                label={renderLabel}
                 outerRadius={120}
                 fill="#8884d8"
                 dataKey="value"

@@ -17,7 +17,8 @@ export function SearchInput({
   ...props
 }: SearchInputProps) {
   const [value, setValue] = React.useState("");
-  const timeoutRef = React.useRef<NodeJS.Timeout>();
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
+  const timeoutRef = React.useRef<any>(null);
 
   const handleChange = (e: React.ChangeEvent<HTMLInputElement>) => {
     const newValue = e.target.value;
