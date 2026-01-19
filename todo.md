@@ -52,14 +52,16 @@
 ## Phase 2: Core UI Components
 
 ### Reusable Components to Create
-- [ ] **Data Table** - Sortable, searchable, paginated table component
-- [ ] **Modal/Dialog** - For forms and confirmations
-- [ ] **Form Components** - Select, DatePicker, Phone Input
-- [ ] **Stats Card** - For dashboard KPIs
-- [ ] **Status Badge** - For lead/deal status display
-- [ ] **Search Input** - With debounce for API calls
-- [ ] **Loading States** - Skeleton loaders for data fetching
-- [ ] **Error Handling** - Toast notifications, error boundaries
+- [x] **Data Table** - Added shadcn/ui table component
+- [x] **Modal/Dialog** - Added shadcn/ui dialog component
+- [x] **Form Components** - Added select component (DatePicker, Phone pending)
+- [x] **Stats Card** - Created `stats-card.tsx` with trend indicators
+- [x] **Status Badge** - Added shadcn/ui badge component
+- [x] **Search Input** - Created `search-input.tsx` with debounce
+- [x] **Loading States** - Created `loading-skeletons.tsx`
+- [x] **Empty State** - Created `empty-state.tsx`
+- [x] **Page Header** - Created `page-header.tsx`
+- [ ] **Error Handling** - Toast notifications (sonner added)
 
 ---
 
